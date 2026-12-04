@@ -1166,6 +1166,9 @@ class InstantEditor
 
         let tree = aeClippingsTree.getTree();
         let selectedNode = tree.activeNode;
+        if (!selectedNode) {
+          return;
+        }
 
         if (selectedNode.isFolder()) {
           let fldrID = parseInt(selectedNode.key);
@@ -2027,6 +2030,10 @@ function initInstantEditing()
   $("#clipping-name").attr("placeholder", browser.i18n.getMessage("clipMgrNameHint")).blur(aEvent => {
     let tree = aeClippingsTree.getTree();
     let selectedNode = tree.activeNode;
+    if (!selectedNode) {
+      return;
+    }
+
     let name = aEvent.target.value;
     let id = parseInt(selectedNode.key);
 
