@@ -4,14 +4,14 @@
 
 
 :root {
-    --url-icon-search-textbox: url("chrome://global/skin/icons/search-textbox.svg");
+    --url-icon-search-textbox: url("../img/search-textbox.svg");
     --url-icon-search-reset: url("../img/search-reset.svg");
 }
 
 @media (prefers-color-scheme: dark) {
     :root {
-	--url-icon-search-textbox: url("../img/search-textbox-dk.svg");
-	--url-icon-search-reset: url("../img/search-reset-dk.svg");
+        --url-icon-search-textbox: url("../img/search-textbox-dk.svg");
+        --url-icon-search-reset: url("../img/search-reset-dk.svg");
     }
 }
 
